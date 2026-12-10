@@ -1,0 +1,49 @@
+<Solution>
+  <Folder Name="/00 - Natuknice/">
+    <File Path="00 - Uvod.md" />
+    <File Path="14 - Uzorci u ASP.NET Core.md" />
+    <File Path="15 - Kviz i zaključak.md" />
+    <File Path="Design Patterns - prezentacija.pptx" />
+    <File Path="Directory.Build.props" />
+  </Folder>
+  <Folder Name="/11-1 - Decorator/">
+    <File Path="11-1 - Decorator Design Pattern/README.md" />
+    <Project Path="11-1 - Decorator Design Pattern/WithoutPattern/Decorator.WithoutPattern.csproj" />
+    <Project Path="11-1 - Decorator Design Pattern/WithPattern/Decorator.WithPattern.csproj" />
+  </Folder>
+  <Folder Name="/11-2 - Composite/">
+    <File Path="11-2 - Composite Design Pattern/README.md" />
+    <Project Path="11-2 - Composite Design Pattern/WithoutPattern/Composite.WithoutPattern.csproj" />
+    <Project Path="11-2 - Composite Design Pattern/WithPattern/Composite.WithPattern.csproj" />
+  </Folder>
+  <Folder Name="/11-3 - Adapter/">
+    <File Path="11-3 - Adapter Design Pattern/README.md" />
+    <Project Path="11-3 - Adapter Design Pattern/WithoutPattern/Adapter.WithoutPattern.csproj" />
+    <Project Path="11-3 - Adapter Design Pattern/WithPattern/Adapter.WithPattern.csproj" />
+  </Folder>
+  <Folder Name="/11-4 - Facade/">
+    <File Path="11-4 - Facade Design Pattern/README.md" />
+    <Project Path="11-4 - Facade Design Pattern/WithoutPattern/Facade.WithoutPattern.csproj" />
+    <Project Path="11-4 - Facade Design Pattern/WithPattern/Facade.WithPattern.csproj" />
+  </Folder>
+  <Folder Name="/12-1 - Template Method/">
+    <File Path="12-1 - Template Method Design Pattern/README.md" />
+    <Project Path="12-1 - Template Method Design Pattern/WithoutPattern/TemplateMethod.WithoutPattern.csproj" />
+    <Project Path="12-1 - Template Method Design Pattern/WithPattern/TemplateMethod.WithPattern.csproj" />
+  </Folder>
+  <Folder Name="/12-2 - Chain of Responsibility/">
+    <File Path="12-2 - Chain of Responsibility Design Pattern/README.md" />
+    <Project Path="12-2 - Chain of Responsibility Design Pattern/WithoutPattern/ChainOfResponsibility.WithoutPattern.csproj" />
+    <Project Path="12-2 - Chain of Responsibility Design Pattern/WithPattern/ChainOfResponsibility.WithPattern.csproj" />
+  </Folder>
+  <Folder Name="/12-3 - Template Method and Chain/">
+    <File Path="12-3 - Template Method and Chain Combined/README.md" />
+    <Project Path="12-3 - Template Method and Chain Combined/WithoutPattern/TemplateMethodAndChain.WithoutPattern.csproj" />
+    <Project Path="12-3 - Template Method and Chain Combined/WithPattern/TemplateMethodAndChain.WithPattern.csproj" />
+  </Folder>
+  <Folder Name="/13-1 - Operation Result/">
+    <File Path="13-1 - Operation Result Design Pattern/README.md" />
+    <Project Path="13-1 - Operation Result Design Pattern/WithoutPattern/OperationResult.WithoutPattern.csproj" />
+    <Project Path="13-1 - Operation Result Design Pattern/WithPattern/OperationResult.WithPattern.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,13 @@
+# .NET build output
+**/bin/
+**/obj/
+TestResults/
+
+# IDE and user-specific settings
+.idea/
+.vs/
+*.user
+*.suo
+
+# Copyrighted reference material kept locally
+/Architecting ASP.NET Core Applications, 3rd Edition/
